@@ -27,3 +27,22 @@ após isso será utilizado uma função da Api deck de cartas, sendo essas A Bra
 - Como Método usamos o GetDeck, GetShuffle, GetBuyCard e GetReturnCards, que servem para pegar as funções da api, e fazer ela serem enviadas para os atributos das classes para que sejam utilizados na tela
 
 ## principais widgets usados para montar a interface no Flutter
+
+| Widget             | Função                                                        |
+|--------------------|---------------------------------------------------------------|
+| `MaterialApp`       | É a base da aplicação Flutter                                |
+| `Scaffold`          | Estrutura geral da tela                                      |
+| `AppBar`            | A barra no topo com o título do app                          |
+| `Center`            | Centraliza os elementos na tela                              |
+| `Column`            | Organiza os elementos verticalmente                          |
+| `Row`               | Organiza os elementos horizontalmente                        |
+| `ListView.builder`  | Cria a lista de forma dinâmica com base nos dados dos jogos  |
+| `Card`              | cria um card para organização de cada item                   |
+| `ListTile`          | Estrutura de cada item (imagem, textos, ação ao clicar)      |
+| `CircleAvatar`      | Mostra a imagem do jogo em formato circular                  |
+| `BottomNavigatorBar`    | Leva para a outras telas quando o usuário toca em um dos itens da barra abaixo|
+| `Scrollbar`         | serve para que a tela não tenha problema de tamanho e possa navega-la  |
+| `Container`         | Serve para guardar as informações e o Column em um container   |
+| `ElevateButton`    | um botão que quando é clicado ativa as funções da Api|
+
+
