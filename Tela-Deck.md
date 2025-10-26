@@ -1,3 +1,5 @@
+# Tela Deck
+
 ## Função
 
 A tela de Deck é acessada pelo bottomNavigationBar e permite o Usuário tocar em quatro botões, com cada um possuindo uma função, sendo essa:
