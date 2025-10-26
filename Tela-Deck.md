@@ -14,6 +14,8 @@ A tela de Deck é acessada pelo bottomNavigationBar e permite o Usuário tocar e
 
 após isso será utilizado uma função da Api deck de cartas, sendo essas A Brand New Deck, Reshuffle the Cards, Draw a Card e Returning cards to the deck, Respectivamente
 
+## Imagens para representar a Tela Deck
+
 <img width="333" height="693" alt="image" src="https://github.com/user-attachments/assets/11630acd-1d29-49cc-ab41-2c0697e16211" />
 
 <img width="330" height="692" alt="image" src="https://github.com/user-attachments/assets/0807cd5b-0912-4c64-8299-b39b9cc24049" />
@@ -28,7 +30,7 @@ após isso será utilizado uma função da Api deck de cartas, sendo essas A Bra
 
 - Como Método usamos o GetDeck, GetShuffle, GetBuyCard e GetReturnCards, que servem para pegar as funções da api, e fazer ela serem enviadas para os atributos das classes para que sejam utilizados na tela
 
-## principais widgets usados para montar a interface no Flutter
+## Principais widgets usados para montar a interface no Flutter
 
 | Widget             | Função                                                        |
 |--------------------|---------------------------------------------------------------|
