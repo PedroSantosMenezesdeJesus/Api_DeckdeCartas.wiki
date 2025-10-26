@@ -40,7 +40,7 @@ após isso será utilizado uma função da Api deck de cartas, sendo essas Addin
 | `Center`            | Centraliza os elementos na tela                              |
 | `Column`            | Organiza os elementos verticalmente                          |
 | `Row`               | Organiza os elementos horizontalmente                        |
-| `ListView.builder`  | Cria a lista de forma dinâmica com base nos dados dos jogos  |
+| `ListView.builder`  | serve para que o scrollbar funcione adequadamente |
 | `Card`              | cria um card para organização de cada item                   |
 | `BottomNavigatorBar`    | Leva para a outras telas quando o usuário toca em um dos itens da barra abaixo|
 | `Scrollbar`         | serve para que a tela não tenha problema de tamanho e possa navega-la  |
