@@ -22,4 +22,8 @@ após isso será utilizado uma função da Api deck de cartas, sendo essas A Bra
 
 ## Classes, Métodos e Atributos
 
-- 
+- Usamos uma classe Deck, cujo os atributos são deckId, shuffled, sucess, remaing e cards, e o método fromJson que pega os atributos do json da Api, e uma classe Card, cujo os atributos são code e image e o metodo fromJson que tambem pega o valor dos atributos do json da Api
+
+- Como Método usamos o GetDeck, GetShuffle, GetBuyCard e GetReturnCards, que servem para pegar as funções da api, e fazer ela serem enviadas para os atributos das classes para que sejam utilizados na tela
+
+## principais widgets usados para montar a interface no Flutter
