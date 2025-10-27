@@ -36,19 +36,27 @@
 - Adding to Piles:
 
   - pilhas tem muitas funções, pilhas são criadas instantemente apenas adicione uma carta comprada para a pilha, uma carta que está em uma pilha pode ser movida a outras pilhas 
-  - Atributos: success, deck_id, shuffled, remaining e piles que possuem o atributo discard que possue o atributo remaining
+  - Atributos: success, deck_id, remaining e piles que possuem o atributo discard que possue o atributo remaining
+
+<img width="1455" height="792" alt="image" src="https://github.com/user-attachments/assets/04688ab5-9db3-4e18-a227-0a0adaa51231" />
 
 - Shuffle Piles:
 
-  - aaa
-  - aaa
+  - embaralhe as pilhas
+  - Atributos: success, deck_id, remaining e piles que possuem o atributo discard que possue o atributo remaining
+
+<img width="1452" height="685" alt="image" src="https://github.com/user-attachments/assets/3881da45-1489-459c-a3e3-74c22affa18a" />
 
 - Listing Cards in Piles:
 
-  - aaa
-  - aaa
+  - Lista todas as cartas em uma pilha
+  - Atributos: success, deck_id, remaining e piles que possuem o atributo player que possue o atributos remaining e o cards, esse que possui os atributos de image, value, suit e code
+
+<img width="1112" height="854" alt="image" src="https://github.com/user-attachments/assets/e743861c-8241-41dc-8894-e44b1a2a5f50" />
 
 - Drawing from Piles:
 
-  - aaa
-  - aaa
+  - compre cartas da pilha de descarte, a quantidade de cartas pode ser especifica ou não assim como a pilha escolhida
+  - Atributos: success, deck_id, remaining e piles que possuem o atributo player que possue o atributos remaining e o cards, esse que possui os atributos de image, value, suit e code
+
+<img width="1176" height="812" alt="image" src="https://github.com/user-attachments/assets/f71ccd5d-e503-44b9-9bf1-36948446a9d7" />
