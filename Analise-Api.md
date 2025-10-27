@@ -1,36 +1,36 @@
 # Analise da Api
 
-## Método que seram utilizados
+## Método que serão utilizados
 
-- A Brand New Deck
-
-  - aaa
-
-- A Brand New Deck
+- A Brand New Deck:
 
   - aaa
 
-- A Brand New Deck
+- Draw a Card:
 
   - aaa
 
-- A Brand New Deck
+- Reshuffle the Cards:
 
   - aaa
 
-- A Brand New Deck
+- Returning cards to the deck:
 
   - aaa
 
-- A Brand New Deck
+- Adding to Piles:
 
   - aaa
 
-- A Brand New Deck
+- Shuffle Piles:
 
   - aaa
 
-- A Brand New Deck
+- Listing Cards in Piles:
+
+  - aaa
+
+- Drawing from Piles:
 
   - aaa
 
