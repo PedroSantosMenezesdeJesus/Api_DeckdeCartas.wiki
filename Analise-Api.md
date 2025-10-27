@@ -28,13 +28,15 @@
 
 - Returning cards to the deck:
 
-  - aaa
-  - aaa
+  - é usado para retornar para o deck sendo elas usadas ou nas pilhas para serem reutilizadas
+  - Atributos: success, deck_id, shuffled, remaining e piles que possuem o atributo discard que possue o atributo remaining
+
+<img width="1511" height="766" alt="image" src="https://github.com/user-attachments/assets/733e86cb-8c54-4cd4-9eca-ead6c4b708d2" />
 
 - Adding to Piles:
 
-  - aaa
-  - aaa
+  - pilhas tem muitas funções, pilhas são criadas instantemente apenas adicione uma carta comprada para a pilha, uma carta que está em uma pilha pode ser movida a outras pilhas 
+  - Atributos: success, deck_id, shuffled, remaining e piles que possuem o atributo discard que possue o atributo remaining
 
 - Shuffle Piles:
 
