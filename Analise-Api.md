@@ -1,40 +1,52 @@
 # Analise da Api
 
-## Método que serão utilizados
+## Método e Atributos que serão utilizados
 
 - A Brand New Deck:
 
-  - aaa
+  - Crie um deck novo de cartas
+  - Atributos: success, deck_id, shuffled e remaining
+
+<img width="1468" height="681" alt="image" src="https://github.com/user-attachments/assets/53baef63-0a44-43f5-aa2c-0f68500f1aa6" />
+
 
 - Draw a Card:
 
-  - aaa
+  - compra cartas do deck, dependo da quantidade que foi aplicada e para funcionar é necessário estar atrelado a um deck_id
+  - Atributos: success, deck_id, remaining e card, que é uma lista com os atributos, code, image, images, value e suit
+
+<img width="1474" height="403" alt="image" src="https://github.com/user-attachments/assets/e11986ef-d38b-44c4-98ab-7ce01f468e4d" />
+
+<img width="871" height="868" alt="image" src="https://github.com/user-attachments/assets/959b4ddc-4a7a-43a6-8925-3ff69f9725ce" />
 
 - Reshuffle the Cards:
 
-  - aaa
+  - embaralha todo deck, caso queira embaralhar somente as cartas sobrando é só aplicar remaining igual a verdadeiro, para funcionar deve se atribuir o deck_id
+  - Atributos: success, deck_id, shuffled e remaining
+
+<img width="1475" height="662" alt="image" src="https://github.com/user-attachments/assets/6e865d77-7300-4b28-95f0-417f79ae4ee3" />
 
 - Returning cards to the deck:
 
+  - aaa
   - aaa
 
 - Adding to Piles:
 
   - aaa
+  - aaa
 
 - Shuffle Piles:
 
+  - aaa
   - aaa
 
 - Listing Cards in Piles:
 
   - aaa
+  - aaa
 
 - Drawing from Piles:
 
   - aaa
-
-## Atributos das funções
-
-- Atributos
-
+  - aaa
