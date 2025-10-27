@@ -1,4 +1,4 @@
-Welcome to the Api_DeckdeCartas wiki!
+App de Deck de Cartas é um aplicativo mobile criando em Flutter que utiliza uma série de ações usando a Api de deck de cartas para funcionar
 
 ## Sumário da wiki
 
