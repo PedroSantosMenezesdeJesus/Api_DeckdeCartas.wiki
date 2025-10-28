@@ -16,7 +16,7 @@ após isso será utilizado uma função da Api deck de cartas, sendo essas A Bra
 
 ## Imagens para representar a Tela Deck
 
-<img width="396" height="700" alt="image" src="https://github.com/user-attachments/assets/7019b758-3c85-452c-ba48-30a6bbbdc2d3" />
+<img width="340" height="700" alt="image" src="https://github.com/user-attachments/assets/7019b758-3c85-452c-ba48-30a6bbbdc2d3" />
 
 <img width="330" height="692" alt="image" src="https://github.com/user-attachments/assets/0807cd5b-0912-4c64-8299-b39b9cc24049" />
 
